@@ -1,2 +1,2 @@
-[[Home]]
-[[Reports]]
+- [[Home]]
+- [[Reports]]
