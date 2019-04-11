@@ -1,2 +1,2 @@
 ## Weekly Reports
-- [[Weekly Report #1 (04.08. - 04.12)]]
+- [[Weekly Report 01 (04.08. to 04.12)]]
