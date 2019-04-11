@@ -3,7 +3,7 @@
 - [Preliminary Studies](#Preliminary-Studies)
 - [Project Idea Brainstorming & Surface Search](#Project-Idea-Brainstorming-&-Surface-Search)
   - [Setting PoI (Point of Interest) for Drone by Gesture](#Setting-PoI-(Point-of-Interest)-for-Drone-by-Gesture)
-
+  - [Robot Clearance Detection](#Robot-Clearance-Detection)
 
 
 ## Preliminary Workstation Setup
@@ -19,12 +19,12 @@
 
 
 ## Project Ideas
-#### Setting PoI (Point of Interest) for Drone by Gesture
+### Setting PoI (Point of Interest) for Drone by Gesture
 *i.e. pointing at an object to have the drone move to, hover above, or orbit the object.*
 Preliminary Surface Search:
 - [Gesture Controlled Drones](http://bit.ly/mzhcu_GestureControlledDrones)
 
-#### Robot Clearance Detection
+### Robot Clearance Detection
 *i.e. detect overhanging obstacles or tunnels, then detect height and calculate whether the mobile robot can fit underneath it*
 Preliminary Surface Search:
 - [Overhanging Obstacle Detection](http://bit.ly/mzhcu_OverhangingObstacleDetection)
