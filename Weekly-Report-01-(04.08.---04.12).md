@@ -4,6 +4,8 @@
 - [Project Idea Brainstorming & Surface Search](#Project-Idea-Brainstorming-&-Surface-Search)
   - [Setting PoI (Point of Interest) for Drone by Gesture](#Setting-PoI-(Point-of-Interest)-for-Drone-by-Gesture)
   - [Robot Clearance Detection](#Robot-Clearance-Detection)
+  - [Floor Type Detection](#Floor-Type-Detection)
+  - [Drone Mapping for mobile Robot Pathfinding](#Drone-Mapping-for-mobile-Robot-Pathfinding)
 
 
 ## Preliminary Workstation Setup
@@ -31,3 +33,15 @@ Preliminary Surface Search:
 - [Obstacle Size Measurement](http://bit.ly/mzhcu_ObjectSizeMeasurement)
 - [Distance and Area Measurement](http://bit.ly/mzhcu_DistanceAreaMeasuring)
 - [Camera Based Size Measurement](http://bit.ly/mzhcu_ObstacleSizeMeasurement)
+
+### Floor Type Detection
+*i.e. detect type of ground the robot might drive on, detect different surfaces (soft and hard); detect irregularities (dirt/stains) on uniform surfaces.*
+Preliminary Surface Search:
+- [Image-Based Floor Segmentation](http://bit.ly/mzhcu_ImageBasedFloorSegmentation)
+- [Vision-Based Dirt Detection](http://bit.ly/mzhcu_VisionBasedDirtDetection)
+
+### Drone Mapping for mobile Robot Pathfinding
+*i.e. use drone to map surfaces to help pathfinding and task planning of mobile robot, possibly together with [Floor Type Detection](#Floor-Type-Detection) to find stains or dirt and create tasks for robot task planning.*
+Preliminary Surface Search:
+- [UAV-Robot-Collaboration](http://bit.ly/mzhcu_UAV-Robot-Collaboration)
+- [Drone Pathfinding for Mobile Robot](http://bit.ly/mzhcu_DronePathfinding)
