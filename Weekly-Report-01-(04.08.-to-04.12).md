@@ -17,7 +17,7 @@
 
 ## Preliminary Studies
 - Read through [ROS Getting Started](http://wiki.ros.org/ROS/StartGuide)
-- Read first few Chapters of "Learning OpenCV 3" by Kaehler & Bradski ([O'Reilly](http://shop.oreilly.com/product/0636920044765.do)
+- Read first few Chapters of "Learning OpenCV 3" by Kaehler & Bradski ([O'Reilly](http://shop.oreilly.com/product/0636920044765.do))
 
 
 ## Project Ideas
