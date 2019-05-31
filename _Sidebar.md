@@ -1,3 +1,3 @@
 - [[Home]]
 - [[Reports]]
-  - [Latest Weekly Report](Weekly-Report-06-(05.20.-~-05.24.))
+  - [Latest Weekly Report](Weekly-Report-07-(05.27.-~-05.31.))
