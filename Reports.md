@@ -8,3 +8,5 @@
 - [[Weekly Report 05 (05.13. ~ 05.17.)]]
 - [[Weekly Report 06 (05.20. ~ 05.24.)]]
 - [[Weekly Report 07 (05.27. ~ 05.31.)]]
+- [[Weekly Report 08 (06.03. ~ 06.07.)]]
+- [[Weekly Report 09 (06.10. ~ 06.14.)]]

@@ -1,0 +1,17 @@
+## Overview
+- [May Monthly Report](#May-Monthly-Report)
+- [Tutorial Project: Classifying Movie Reviews](#Tutorial-Project:-Classifying-Movie-Reviews)
+- [Plans for Week 09](#Plans-for-Week-09)
+
+## May Monthly Report
+- [May Monthly Report](../MonthlyReports/MayMonthlyReport.md) contains results of the project survey
+    - Summary of reviewed literature
+    - Project scope and comparison to literature
+
+## Tutorial Project: Classifying Movie Reviews
+- started tutorial to classify movie reviews form IMDB dataset (50000 reviews)
+
+
+## Plans for Week 10
+1. Focus on "Deep Learning with Python" especially tutorils
+2. Recreate network of "Have I Reached the Intersection"
