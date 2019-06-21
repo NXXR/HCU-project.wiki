@@ -1,4 +1,4 @@
 - [[Home]]
 - [[Reports]]
   - [Latest Monthly Report](Monthly-Report-May)
-  - [Latest Weekly Report](Weekly-Report-09-(06.10.-~-06.14.))
+  - [Latest Weekly Report](Weekly-Report-10-(06.17.-~-06.21.))
