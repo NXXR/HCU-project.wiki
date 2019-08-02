@@ -1,6 +1,6 @@
 ## Overview
 - [CG Dataset Generation](#CG-Dataset-Generation)
-- [Plans ofr Week 17](#Plans-for-Week-17)
+- [Plans for Week 17](#Plans-for-Week-17)
 
 ## CG Dataset Generation
 - worked on blender script
