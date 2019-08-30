@@ -19,3 +19,6 @@
 - [[Weekly Report 15 (07.22. ~ 07.26.)]]
 - [[Weekly Report 16 (07.29. ~ 08.02.)]]
 - [[Weekly Report 17 (08.05. ~ 08.09.)]]
+- [[Weekly Report 18 (08.12. ~ 08.16.)]]
+- [[Weekly Report 19 (08.19. ~ 08.23.)]]
+- [[Weekly Report 20 (08.26. ~ 08.30.)]]
