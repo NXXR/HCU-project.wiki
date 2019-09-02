@@ -23,13 +23,13 @@ After the layout is generated, the camera is placed semi randomly:
 - for corridors the camera is placed either inside the centerpiece or inside an adjacent corridor facing towards the 
 intersection with a random variation of ±30°.
 
-![](../../notes/img/Blender_CamSpawnArea.png)
+![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/Blender_CamSpawnArea.png)
 *Boundaries of the random camera position*
 
 Finally the script renders normal an panoramic pictures. During renders of the test set both pictures are rendered 
 together, so the test dataset contains the same layout in both perspectives.
 
-![](../../notes/img/Blender_NormalPanoComparison.png)
+![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/Blender_NormalPanoComparison.png)
 *Sample of test images: normal perspective on the left, equirectangular perspective on the right; corridor in the top
  row, intersection in the bottom row*
 
@@ -46,8 +46,8 @@ The network is structured into three convolutional layers, each followed by a po
 Two networks are trained, one with the normal perspective images, and one with the equirectangular images. The 
 training was conducted for 60 epochs, which took approximately 1h 15min.
 
-![](../../notes/img/intersectNet_0831-0849_Accuracy.png)
-![](../../notes/img/intersectNet_0831-0849_Loss.png)
+![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/intersectNet_0831-0849_Accuracy.png)
+![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/intersectNet_0831-0849_Loss.png)
 *Compared Training Accuracy and Loss*
 
 The final results of both networks are shown below:
