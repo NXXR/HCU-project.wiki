@@ -1,4 +1,4 @@
 - [[Home]]
 - [[Reports]]
-  - [Latest Monthly Report](Monthly-Report-July)
+  - [Latest Monthly Report](Monthly-Report-August)
   - [Latest Weekly Report](Weekly-Report-20-(08.26.-~-08.30.))
