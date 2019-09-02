@@ -15,7 +15,7 @@ corridor, a corner, or a dead end. If the centerpiece has three or four connecti
 centerpiece is rotated randomly in 90°-steps. The script also uses a list of different Textures for floor, ceiling 
 and walls to further randomize the scene.
 
-![](../../notes/img/Blender_Schematic_Combined.png)
+![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/Blender_Schematic_Combined.png)
 *Different options for the centerpiece layout*
 
 After the layout is generated, the camera is placed semi randomly:
