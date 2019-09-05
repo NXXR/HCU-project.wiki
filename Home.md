@@ -317,7 +317,6 @@ Two networks are trained, one with the normal perspective images, and one with t
 
 ![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/intersectNet_0831-0849_Accuracy.png)
 ![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/intersectNet_0831-0849_Loss.png)
-*Compared Training Accuracy and Loss*
 
 The final results of both networks are shown below:
 
