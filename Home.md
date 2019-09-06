@@ -20,8 +20,8 @@
 - [IntersectNet](#IntersectNet)
     - [CG Dataset](#CG-Dataset)
     - [Network](#Network)
-        - [Test with Real Images](#Test-with-Real-Images)
-    - [Results and Future Work](#Results-and-Future-Work)
+    - [Test with Real Images](#Test-with-Real-Images)
+- [Results and Future Work](#Results-and-Future-Work)
 
 ## Introduction
 This projects consists of three major parts. First, a survey was conducted to review studies and projects that may be
@@ -100,7 +100,7 @@ The steering angle and speed are rather easy for the network to predict, as the 
 Taskonomy is a meta-learning project that seeks to find the complex mapping between different tasks. This way,
  relationships between learning tasks can be used to avoid minute and expensive isolated training. Additionally, the
  successively more abstract representations can be used for multiple related outputs.
-Based on source and target tasks a hypergraph in created to visualize task learning transferability, which can be
+Based on source and target tasks a hyper-graph in created to visualize task learning transferability, which can be
  used to estimate an optimal transfer policy.
 
 ### End To End Navigation with Branch Turning Support Using Convolutional Neural Network
@@ -131,12 +131,12 @@ The project identified the reliable detection of intersection an important probl
  without a Recurrent Neural Network component.
 
 ## Workstation Setup
-The laptop workstation runs keras 2.2.4 with tensorflow 1.6.0 as backend. The laptop only supports CPU training as it
- is equipped with an AMD Radeon R7 M360 and an OpenCL compatible keras backend for AMD graphics cards could not be 
+The laptop workstation runs keras 2.2.4 with tensorflow 1.6.0 as back-end. The laptop only supports CPU training as it
+ is equipped with an AMD Radeon R7 M360 and an OpenCL compatible keras back-end for AMD graphics cards could not be 
  found and implemented. Due to this limitation it is only used sparingly in training of the initial tutorial projects,
  as well as analysis and visualization of training results.
 
-The desktop workstation runs keras 2.2.4 too. However, it uses the tensorflow 1.13.1 GPU build as backend. The Desktop
+The desktop workstation runs keras 2.2.4 too. However, it uses the tensorflow 1.13.1 GPU build as back-end. The Desktop
  fully supports GPU enhanced training, as it is equipped with an NVIDIA Quadro K620 graphics card. Because of the GPU
  enhanced training, it is used to train the tutorial projects so far.
 
@@ -185,12 +185,12 @@ After training the k-fold validation scores are averaged and compared to the val
 |**Total**|**0,8770**|**0,8682**|
 
 Additionally the loss and accuracy are plotted over the training process.
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/classifyMovieReviews_Loss.png)
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/classifyMovieReviews_Accuracy.png)
+![](../notes/img/classifyMovieReviews_Loss.png)
+![](../notes/img/classifyMovieReviews_Accuracy.png)
 
 The k-fold cross-validation approach performs on average very similar to the hold-out validation model. However, as it
  is training multiple networks, training takes significantly longer. Due to this, hold-out validation is recommended
- when a big dataset is available. With a limited dataset the f-fold cross-validation produces a more stable result as it
+ when a big dataset is available. With a limited dataset the k-fold cross-validation produces a more stable result as it
  is forming the average of several networks that are trained on different variations of the same data.
  
 ### Classification of Newswire Topics
@@ -210,15 +210,15 @@ The dropout model consists of three layers with a dropout after each layer:
 The optimisation is RMSprop with a learning rate of 0.001 and the loss function is categorical cross-entropy.
 Both networks are trained for 20 epochs.
 
-After training, the networks the show simillar validation scores:
+After training, the networks the show similar validation scores:
 
 |       | With Dropout | Without Dropout |
 |------:|:-------------|:----------------|
-| Score | 0.7707       | 0.7791          |
+| Score | 0,7707       | 0,7791          |
 
 Additionally the loss and accuracy are plotted over the training process
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/classifyNewswireTopics_Loss.png)
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/classifyNewswireTopics_Accuracy.png)
+![](../notes/img/classifyNewswireTopics_Loss.png)
+![](../notes/img/classifyNewswireTopics_Accuracy.png)
 
 While the network without dropout arrives at an optimal loss and accuracy faster, needing less epochs, the network with
  dropout need a longer training time but is very resistant to overfitting. While the training loss and accuracy scores
@@ -232,7 +232,7 @@ The Dogs vs. Cats dataset is provided by Kaggle.com as part of a computer vision
  reduced to 2000 training images, and 1000 images each for validation and testing.
 
 ##### Data Preprocessing and Augmentation
-For preprocessing, the  jpeg pictures are decoded into a pixel grid for each color channel resulting in a tensor of
+For preprocessing, the  JPEG pictures are decoded into a pixel grid for each color channel resulting in a tensor of
  the picture dimensions times the 3 color channels (150 x 150 x 3). After it the tensor is normalized from  pixel
  values in [0, 255] to [0, 1]. To prevent the strain of loading all available pictures, a generator is created that
  streams preprocessed pictures and their binary label from the directory as needed in batches of 20 tensors at a time.
@@ -246,19 +246,19 @@ image before preprocessing:
 - flipping the image along the vertical axis
 
 Any newly created pixels pixels with unknown values during processes like rotations and shifts are filled with the 
-values of their nearest neighbors.
+values of their nearest neighbours.
  
 #### Network Structure and Training
 The planned network is structured to contain four convolutional layers, each followed by a pooling layer to abstract
- and downsample the representation and avoid overfitting. Additionally after the convolutional layers there is a
- layer to flatten the representation and randomly drop out 50% during training to further avoid overfitting.
- Finally there is a fully connected (dense) layer for the classification, as well as a final fully connected layer to
+ and downsample the representation and to avoid overfitting. Additionally, after the convolutional layers there is a
+ layer to flatten the representation and randomly drop out 50% of the weights during training to further avoid 
+ overfitting. Finally there is a fully connected (dense) layer for the classification, as well as a final fully connected layer to
  reduce the features to a single prediction value.
-The Network was then trained on the augmented and preprocessed images for 100 epochs and achieved a final accuracy on
+The Network was then trained on the augmented and preprocessed images for 100 epochs and achieves a final accuracy on
  the test images of 81%.
 
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/convnetFromScratch_Loss.png)
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/convnetFromScratch_Accuracy.png)
+![](../notes/img/convnetFromScratch_Loss.png)
+![](../notes/img/convnetFromScratch_Accuracy.png)
 
 While 81-82% accuracy is not the best possible result, the network shows that training a network on a small
  but augmented dataset still shows an increase in accuracy of about 15% relative to a network trained without
@@ -276,7 +276,7 @@ The Network aims to solve a problem similar to the problem identified in the [Ha
 
 ### CG Dataset
 As there are no datasets of solely corridors and intersections that are taken at the correct height for a mobile
- robot, and are labeled correctly, a blender script is created to generate CG renders of corridor samples.
+ robot, and are labelled correctly, a blender script is created to generate CG renders of corridor samples.
 The Script has a list of different centerpieces for the different amount of possible connections to
  adjacent corridors. The scene is deemed a corridor, if it has two or less connections, resulting in a straight
  corridor, a corner, or a dead end. If the centerpiece has three or four connections, it is considered an intersection.
@@ -284,21 +284,21 @@ Each intersection option has two different layouts, one with soft, and one with 
  centerpiece is rotated randomly in 90°-steps. The script also uses a list of different Textures for floor, ceiling
  and walls to further randomize the scene.
 
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/Blender_Schematic_Combined.png)
+![](../notes/img/Blender_Schematic_Combined.png)
 *Different options for the centerpiece layout*
 
-After the layout is generated, the camera is placed semi randomly:
+After the layout is generated, the camera is placed semi-randomly:
 - for intersections the camera is placed within the intersection at a random rotation angle.
 - for corridors the camera is placed either inside the centerpiece or inside an adjacent corridor facing towards the
  intersection with a random variation of ±30°.
 
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/Blender_CamSpawnArea.png)
+![](../notes/img/Blender_CamSpawnArea.png)
 *Boundaries of the random camera position*
 
-Finally the script renders normal an panoramic pictures. During renders of the test set both pictures are rendered
+Finally the script renders normal and spherical images. During renders of the test set both pictures are rendered
  together, so the test dataset contains the same layout in both perspectives with the same name.
 
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/Blender_NormalPanoComparison.png)
+![](../notes/img/Blender_NormalPanoComparison.png)
 *Sample of test images: normal perspective on the left, equirectangular perspective on the right; corridor in the top
  row, intersection in the bottom row*
 
@@ -306,38 +306,37 @@ The generated dataset contains 18.000 images, 9.000 images in each perspective (
  images are split into 5.000 training images, 2.000 validation images, and 2.000 test images. Each split has an equal
  amount of corridor and intersection images.
 
-### Network
+### Network Structure and Training
 The network is structured into three convolutional layers, each followed by a pooling layer to abstract the features.
- After the main layers, the network hs a layer to flatten the information. During training a 50% dropout is used to
- counteract the limited variety of the dataset. Finally, two fully connected layers processes the information and
- produce the final prediction value.
+ After the convolution layers, the network has a layer to flatten the extracted information. During training a 50%
+ dropout is used to counteract the limited variety of the dataset. Finally, two fully connected layers processes the 
+ information and produce the final prediction value.
 
-Two networks are trained, one with the normal perspective images, and one with the equirectangular images. The
- training was conducted for 60 epochs, which took approximately 1h 15min.
+Two networks are trained, one with the normal perspective images, and one with the equirectangular images for
+ comparison. The training was conducted for 60 epochs, which took approximately 1 h 15 min.
 
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/intersectNet_0831-0849_Accuracy.png)
-![](https://github.com/NXXR/HCU-project/blob/master/docs/notes/img/intersectNet_0831-0849_Loss.png)
+![](../notes/img/intersectNet_0831-0849_Accuracy.png)
+![](../notes/img/intersectNet_0831-0849_Loss.png)
 
 The final results of both networks are shown below:
 
 | Image Type | Accuracy | Loss   |
 |:-----------|---------:|:-------|
-| Normal     |   84.2 % | 0.3153 | 
-| Panorama   |  100.0 % | 0.0005 |
+| Normal     |   0,8420 | 0,3153 | 
+| Panorama   |   0,9999 | 0,0005 |
 
-#### Test with Real Images
+### Test with Real Images
 To evaluate the ability of the network to distinguish real pictures of corridors and intersections, 30 images, 12
  images of corridors and intersections each, as well as 6 images of locations hard to distinguish (lobby, outdoors,
- and staircase pictures).
-However the network only predicts 14 of the 24 labeled pictures correctly (58%). All errors are corridors wrongly
- predicted as intersections, which means 10 of the 12 corridor pictures are predicted wrongly. This means the network
- tends to classify pictures as intersections instead of corridors. The reason for this inaccuracy is hard to judge,
- one possibility is the strong difference between corridors and intersections in the CG dataset, so the network might
- recognize wider corridors or open spaces as intersections as it learned that corridors are as narrow as the CG
- dataset suggests (~2m wide corridors). Another reason might be additional, bright light sources and reflections
- leading the network to assume additional paths, as the corridors in the dataset are only dimly lit.
+ and staircase pictures). However the network only predicts 14 of the 24 labelled pictures correctly (58%). All 
+ errors are corridors wrongly predicted as intersections, which means the network tends to classify pictures as 
+ intersections instead of corridors. The reason for this inaccuracy is hard to judge, one possibility is the strong 
+ difference between corridors and intersections in the CG dataset, so the network might recognize wider corridors or 
+ open spaces as intersections as it learned that corridors are as narrow as the CG dataset suggests (~2 m wide 
+ corridors). Another reason might be additional, bright light sources and reflections leading the network to assume 
+ additional paths, as the corridors in the dataset are only dimly lit.
 
-### Results and Future Work
+## Results and Future Work
 While the network performs well on the CG images, it is insufficient for use on real images, likely reasons are the
  limited variety and quality of the CG dataset. Nonetheless, the project shows the advantages of using spherical
  imaging for autonomous navigation and detection tasks. The spherical images reduce the sensors needed for reliable
